@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Погода</title>
+  </head>
+  <body>
+    <h1>Погода</h1>
+
+    <form class="weather-form">
+      <label for="city">Введите название города</label>
+
+      <input
+        class="city-input"
+        id="city"
+        type="text"
+        placeholder="Например, Москва"
+      />
+
+      <button type="submit">Показать погоду</button>
+    </form>
+    <p class="loading" hidden>Загрузка...</p>
+
+    <p class="error" hidden></p>
+
+    <section class="weather" hidden>
+      <h2 class="city-name">Москва</h2>
+
+      <img class="weather-icon" src="" alt="Погодные условия" />
+
+      <p>
+        Температура:
+        <span class="temperature"></span>
+      </p>
+
+      <p>
+        Ощущается как:
+        <span class="apparent-temperature"></span>
+      </p>
+
+      <p>
+        Влажность:
+        <span class="humidity"></span>
+      </p>
+
+      <p>
+        Скорость ветра:
+        <span class="wind-speed"></span>
+      </p>
+
+      <p>
+        Погода:
+        <span class="weather-description"></span>
+      </p>
+    </section>
+
+    <section class="history">
+      <h2>Последние города</h2>
+      <ul class="history-list"></ul>
+    </section>
+  </body>
+  <script src="./script.js" defer></script>
+</html>
